@@ -6,10 +6,10 @@ website:
   title: "Paityn Richardson"
   navbar:
     left: 
-      - text: "Summer 2025"
+      - text: "DS4HS"
         menu:
           - href: ResearchPoster.qmd
-          - text: "Research Blog"
+          - text: "Research Blog 2025"
             href: ResearchBlog.qmd
       - text: "Projects"
         menu:

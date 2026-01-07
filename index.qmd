@@ -1,16 +1,19 @@
 ---
-title: "About Me"
+title: "Paityn Richardson"
+image: Headshot.jpeg
 subtitle: "Hi! My name is Paityn Richardson and I am a Junior @ Pomona College. I am majoring in Computer Science and Politics and also pursuing a minor in Data Science."
 
 about:
   template: solana
-  image: Headshot.jpeg
   image-width: 20em
   image-shape: round
   links: 
     - text: Email
       href: mailto:richardsonpai2338@gmail.com
-    - icon: instagram
-      text: Insta
-      href: https://www.instagram.com/paityn_richardson/
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/paityn-richardson-7786842b7/
+    - text: Github
+      href: https://github.com/DS4HS/DS4HS.github.io
 ---
+
+![](images/spn_icon.jpeg){width="27"} Graphics, Content, & Research Intern @ Sports Philanthropy Network

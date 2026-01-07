@@ -225,8 +225,8 @@ strength_data|>
   geom_col(fill = "steelblue") + 
   labs(
     title = "WNBA 2025 Regular Season Ranking",
-    x = "Power/Strength Index",
-    y = "Team",
+    x = "Team",
+    y = "Power/Strength Index"
   ) +
   coord_flip() + 
   theme_linedraw()
@@ -241,3 +241,9 @@ One key finding is that the linear-algebraic rankings sometimes differ from offi
 This project demonstrates the power of linear algebra in sports analytics: systems of equations, least-squares solutions, and constraint enforcement can all be applied to real-world datasets to yield interpretable and objective rankings. Looking forward, this analysis could be further refined by incorporating additional factors, such as home-court advantage, weighted games based on recency, or capping margins to reduce the influence of outlier blowouts. Such extensions would allow for an even more accurate and flexible evaluation of team performance.
 
 Overall, the project shows that linear algebra is not just an abstract mathematical tool, but a practical framework for understanding competitive sports and producing rankings that reflect relative team strengths more faithfully than traditional methods.
+
+## Bibliography
+
+-   Barrow, D., Drayer, I., Elliott, P., Gaut, G., and Osting, B. “Ranking Rankings: An Empirical Comparison of Sports Ranking Methods.” UCLA CAM Report 13-08 (2013). [access](https://ww3.math.ucla.edu/camreport/cam13-08.pdf)
+-   Olver, Peter J., and Chehrzad Shakiban. Applied Linear Algebra. Springer. (class textbook)
+-    Franceschet, Massimo, and Enrico Bozzo. “The Massey’s Method for Sport Rating: A Network Science Perspective.” arXiv preprint (2017). [access](https://arxiv.org/pdf/1701.03363.pdf)
