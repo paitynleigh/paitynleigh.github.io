@@ -8,7 +8,7 @@ website:
     left: 
       - text: "Writing Samples"
         menu: 
-          - href: writing.qmd
+          - href: writing.pdf
           - text: "Operation Midway Blitz Memo"
       - text: "DS4HS"
         menu:
