@@ -8,10 +8,8 @@ website:
     left: 
       - text: "Writing Samples"
         menu: 
-          - href: writing.pdf
+          - href: writing.qmd
           - text: "Operation Midway Blitz Memo"
-          - href: WritingSample.pdf
-          - text: "Comparative Economic Analysis"
       - text: "DS4HS"
         menu:
           - href: ResearchPoster.qmd
