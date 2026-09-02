@@ -8,7 +8,7 @@ website:
     left: 
       - text: "Upgrading Nonprofits Internship Application"
         menu: 
-          - href: Uppgrading_Nonprofits_Application.pdf
+          - href: app.pdf
           - text: "Application"
       - text: "DS4HS"
         menu:
