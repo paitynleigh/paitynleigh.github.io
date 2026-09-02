@@ -6,10 +6,10 @@ website:
   title: "Paityn Richardson"
   navbar:
     left: 
-      - text: "Writing Samples"
+      - text: "Upgrading Nonprofits Internship Application"
         menu: 
-          - href: writing.pdf
-          - text: "Operation Midway Blitz Memo"
+          - href: Uppgrading_Nonprofits_Application.pdf
+          - text: "Application"
       - text: "DS4HS"
         menu:
           - href: ResearchPoster.qmd
