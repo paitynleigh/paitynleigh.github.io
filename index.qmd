@@ -16,4 +16,4 @@ about:
       href: https://github.com/DS4HS/DS4HS.github.io
 ---
 
-![](images/spn_icon.jpeg){width="27"} Graphics, Content, & Research Intern @ Sports Philanthropy Network
+![](images/spn_icon.jpeg){width="27"} Graphics, Content, & Research Intern \@ Sports Philanthropy Network

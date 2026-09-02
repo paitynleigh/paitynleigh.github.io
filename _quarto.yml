@@ -6,6 +6,12 @@ website:
   title: "Paityn Richardson"
   navbar:
     left: 
+      - text: "Writing Samples"
+        menu: 
+          - href: writing.pdf
+          - text: "Operation Midway Blitz Memo"
+          - href: WritingSample.pdf
+          - text: "Comparative Economic Analysis"
       - text: "DS4HS"
         menu:
           - href: ResearchPoster.qmd
