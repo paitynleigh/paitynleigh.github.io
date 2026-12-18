@@ -1,7 +1,7 @@
 ---
 title: "Paityn Richardson"
 image: Headshot.jpeg
-subtitle: "Hi! My name is Paityn Richardson and I am a Junior @ Pomona College. I am majoring in Computer Science and Politics and also pursuing a minor in Data Science."
+subtitle: "Hi! My name is Paityn Richardson and I am a Senior @ Pomona College. I am majoring in Computer Science and Politics and also pursuing a minor in Data Science. My work often lies at the intersection of law and technology, and I am passionate about leveraging these two fields to inform policy platforms and solve issues affcting marginalized or oppressed populations"
 
 about:
   template: solana
@@ -15,5 +15,9 @@ about:
     - text: Github
       href: https://github.com/DS4HS/DS4HS.github.io
 ---
+
+![](pc.png){width="27"}Women in Global Security Fellow, Pomona College
+
+![](us_senate.png){width="27"}Legislative Intern \@ Chicago Office of Senator Richard J. Durbin
 
 ![](images/spn_icon.jpeg){width="27"} Graphics, Content, & Research Intern \@ Sports Philanthropy Network

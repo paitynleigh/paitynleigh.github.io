@@ -32,11 +32,11 @@ Together, I will use concepts from systems of equations, overdetermined models, 
 
 The specific model used in this project is based on the Massey method and the equivalent **game-row design matrix** formulation. The Massey method expresses each game as a linear equation relating the two teams' strengths to the final score margin. For a game where Team i plays Team j, and the margin is $m = score_i - score_j$, the resulting equation would be: $$x_i - x_j = m$$ Stacking the equations from each game results in the matrix $Ax = b$ where:
 
--   A is the **Massey Matrix**, which contains +1 for teamA, -1 for teamB, and 0 elsewhere.
+- A is the **Massey Matrix**, which contains +1 for teamA, -1 for teamB, and 0 elsewhere.
 
--   x is the vector of team strengths
+- x is the vector of team strengths
 
--   b is the vector of observed score margins
+- b is the vector of observed score margins
 
 This matrix is typically tall (more games than teams), so the system is **overdetermined**, and we solve it using least squares.
 
@@ -62,11 +62,11 @@ To model the mathematical processes utilized in this project, we will construct 
 
 We can arbitrarily index the teams as follows:
 
--   1 = Minnesota Lynx
+- 1 = Minnesota Lynx
 
--   2 = Los Angeles Sparks
+- 2 = Los Angeles Sparks
 
--   3 = Dallas Wings
+- 3 = Dallas Wings
 
 Each game yields an equation of the form “score of Team A minus score of Team B equals margin.” Writing these equations in matrix form gives:
 
@@ -244,6 +244,6 @@ Overall, the project shows that linear algebra is not just an abstract mathemati
 
 ## Bibliography
 
--   Barrow, D., Drayer, I., Elliott, P., Gaut, G., and Osting, B. “Ranking Rankings: An Empirical Comparison of Sports Ranking Methods.” UCLA CAM Report 13-08 (2013). [access](https://ww3.math.ucla.edu/camreport/cam13-08.pdf)
--   Olver, Peter J., and Chehrzad Shakiban. Applied Linear Algebra. Springer. (class textbook)
--    Franceschet, Massimo, and Enrico Bozzo. “The Massey’s Method for Sport Rating: A Network Science Perspective.” arXiv preprint (2017). [access](https://arxiv.org/pdf/1701.03363.pdf)
+- Barrow, D., Drayer, I., Elliott, P., Gaut, G., and Osting, B. “Ranking Rankings: An Empirical Comparison of Sports Ranking Methods.” UCLA CAM Report 13-08 (2013). [access](https://ww3.math.ucla.edu/camreport/cam13-08.pdf)
+- Olver, Peter J., and Chehrzad Shakiban. Applied Linear Algebra. Springer. (class textbook)
+-  Franceschet, Massimo, and Enrico Bozzo. “The Massey’s Method for Sport Rating: A Network Science Perspective.” arXiv preprint (2017). [access](https://arxiv.org/pdf/1701.03363.pdf)

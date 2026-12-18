@@ -6,10 +6,17 @@ website:
   title: "Paityn Richardson"
   navbar:
     left: 
-      - text: "Upgrading Nonprofits Internship Application"
-        menu: 
-          - href: app.pdf
-          - text: "Application"
+      - text: "Data Science Capstone"
+        menu:
+          - text: "Final Report"
+            href: Housing_Markets_Homelessness.pdf
+            target: _blank
+          - text: "Interactive Dashboard"
+            href: "https://paitynleigh.shinyapps.io/rental-registry-dashboard/"
+            target: _blank
+          - text: "GitHub Repository"
+            href: "https://github.com/paitynleigh/Data-Science-Captone"
+            target: _blank
       - text: "DS4HS"
         menu:
           - href: ResearchPoster.qmd
